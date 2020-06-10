@@ -12,4 +12,5 @@ Project Setup - 25/05/20 - 1/06/20
 
 [All] - Join the team repository made by Isaac
 
-4th June - Group meeting on discord We are clear now on what roles we have and what that means for us, we have a clear plan heading forward
+4th June - Group meeting on discord
+We are clear now on what roles we have and what that means for us, we have a clear plan heading forward
