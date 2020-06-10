@@ -1,6 +1,6 @@
-Team 17 Log
+# Team 17 Log
 
-Project Setup - (25/05/20 - 1/06/20)
+**Project Setup - (25/05/20 - 1/06/20)**
 
 [All] Complete AVC plan
 
@@ -15,6 +15,6 @@ Project Setup - (25/05/20 - 1/06/20)
 4th June - Group meeting on discord
 We are clear now on what roles we have and what that means for us, we have a clear plan heading forward
 
-Coding core and completion - (1/06/20 - 10/06/20)
+**Coding core and completion - (1/06/20 - 10/06/20)**
 
 Get Core and completion to work
