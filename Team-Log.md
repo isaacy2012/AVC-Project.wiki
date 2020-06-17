@@ -24,4 +24,5 @@ Get Core and completion to work
 **Coding Challenge - (10/06/20 - 16/06/20)**
 
 [All] - Code, Test and Debug Challenge
-*/ Once code has been finalised and has been approved by members in the team; merge challenge code into master with installation instructions provided */
+
+###  Once code has been finalised and has been approved by members in the team; merge challenge code into master with installation instructions provided 
